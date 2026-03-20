@@ -1,7 +1,6 @@
 ﻿using RTPsim.Core;
 using RTPsim.Core.ReelConfig;
 
-// 2. Paylines — 3 примера из 20 (остальные на GitHub)
 var payLines = new PayLine[]
 {
     // ── Straight rows (3) ──────────────────────────────────────────
@@ -54,7 +53,7 @@ var weightedReels = new WeightedSymbol[][]
         new(Symbol.King,     4),
         new(Symbol.Queen,    4),
         new(Symbol.Jack,     5),
-        new(Symbol.Wild,     2),  // середина между 2 и 4
+        new(Symbol.Wild,     2), 
         new(Symbol.Scatter,  2),
     ],
     // Reel 2 — Wild 3 = 8.3%
@@ -82,7 +81,7 @@ var weightedReels = new WeightedSymbol[][]
         new(Symbol.King,     4),
         new(Symbol.Queen,    5),
         new(Symbol.Jack,     5),
-        new(Symbol.Wild,     3),  // середина между 3 и 5
+        new(Symbol.Wild,     3), 
         new(Symbol.Scatter,  2),
     ],
     // Reel 4 — Wild 3 = 8.3%
@@ -99,7 +98,7 @@ var weightedReels = new WeightedSymbol[][]
         new(Symbol.Wild,     2),
         new(Symbol.Scatter,  2),
     ],
-    // Reel 5 — Wild 2 = 5.9% (оставляем минимум для напряжения)
+    // Reel 5 — Wild 2 = 5.9%
     [
         new(Symbol.Diamond,  2),
         new(Symbol.Ruby,     3),
